@@ -1,0 +1,721 @@
+{
+ "city": "الطائف",
+ "updated": "2026-12-30",
+ "source": "https://taif.naifalduraywish.com/",
+ "language": "ar",
+ "places": [
+  {
+   "id": "shubra",
+   "name": "قصر شبرا",
+   "area": "حي شبرا، شمال شرق السور القديم",
+   "about": "بيت صيفي فيه نحو 150 غرفة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/shubra-palace.html",
+   "note": "لم نجد ساعات عمل معلنة في 2026. ذكرته قائمة وجهات الصيف في يوليو 2026، وفي يناير 2026 كتب زائر أن مجموعته لم تتمكن من دخوله."
+  },
+  {
+   "id": "katib",
+   "name": "قصر الكاتب",
+   "area": "حي السلامة",
+   "about": "منه أدار الفيصل صيف الحجاز",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D9%83%D8%A7%D8%AA%D8%A8%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/shubra-palace.html",
+   "note": "بدأ تأهيله سنة 2014 ليكون مقرًا لمركز تاريخ الطائف، ولم نجد إعلانًا عن اكتماله أو عن ساعات دخول."
+  },
+  {
+   "id": "kaaki",
+   "name": "قصر الكعكي وجيرانه",
+   "area": "حي السلامة، خارج السور القديم",
+   "about": "40 غرفة خلصت في سنتين",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D9%83%D8%B9%D9%83%D9%8A%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/shubra-palace.html"
+  },
+  {
+   "id": "souq-balad",
+   "name": "سوق البلد",
+   "area": "وسط الطائف، المنطقة المركزية",
+   "about": "ادخله من باب الريع واطلع من باب الحزم",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/souq-al-balad.html"
+  },
+  {
+   "id": "shuqair",
+   "name": "بيت شقير",
+   "area": "سوق البلد، قرب مسجد عبدالله بن عباس",
+   "about": "110 أمتار فيها ستة مستويات",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D8%B4%D9%82%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/souq-al-balad.html",
+   "note": "لم نجد ساعات زيارة منشورة."
+  },
+  {
+   "id": "ibn-abbas",
+   "name": "مسجد عبدالله بن عباس",
+   "area": "وسط الطائف، على طرف سوق البلد",
+   "about": "المسجد الذي كبر حوله البلد",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D8%A8%D9%86%20%D8%B9%D8%A8%D8%A7%D8%B3%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/old-mosques.html",
+   "note": "ذكرت سبق في أبريل 2026 أن ترميمه جارٍ ضمن برنامج جمعية أفق، من غير تاريخ انتهاء."
+  },
+  {
+   "id": "mithnah",
+   "name": "مساجد المثناة القديمة",
+   "area": "حي المثناة وبساتينه",
+   "about": "مسجد الكوع: 8 أمتار في 7",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%B9%D8%AF%D8%A7%D8%B3%20%D8%A7%D9%84%D9%85%D8%AB%D9%86%D8%A7%D8%A9%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/old-mosques.html",
+   "note": "قد تجد مسجدي العباس والمدهون خلف سياج الترميم."
+  },
+  {
+   "id": "rudaf",
+   "name": "متنزه الردف",
+   "area": "جنوب المدينة",
+   "about": "60 نقشًا بين كراسي الشواء",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D9%86%D8%B2%D9%87%20%D8%A7%D9%84%D8%B1%D8%AF%D9%81%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/parks.html",
+   "note": "كان ضمن وجهات صيف 2026. وقد تجد جزءًا مسيّجًا لأعمال المشروع الجديد."
+  },
+  {
+   "id": "sharif",
+   "name": "متحف الشريف",
+   "area": "الطائف، متحف خاص",
+   "about": "سوق كامل داخل متحف",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D8%AD%D9%81%20%D8%A7%D9%84%D8%B4%D8%B1%D9%8A%D9%81%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/kids.html",
+   "note": "من 4 العصر إلى 12 ليلًا و20 ريالًا بحسب دليل واحد معدّل في أبريل 2026، فاتصل قبل المشوار."
+  },
+  {
+   "id": "waqdani",
+   "name": "حصن الوقداني",
+   "area": "وادي نخب، شرق صناعية الطائف",
+   "about": "حصن بناه شاعر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D8%B5%D9%86%20%D8%A7%D9%84%D9%88%D9%82%D8%AF%D8%A7%D9%86%D9%8A%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/shubra-palace.html"
+  },
+  {
+   "id": "ward-factory",
+   "name": "مصنع القرشي للورد",
+   "area": "مركز الهدا",
+   "about": "12 ألف وردة لوحدة دهن واحدة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B5%D9%86%D8%B9%20%D8%A7%D9%84%D9%82%D8%B1%D8%B4%D9%8A%20%D9%84%D9%84%D9%88%D8%B1%D8%AF%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/rose-farms.html",
+   "note": "برامجه مفتوحة للأهالي والزوار بحسب خبر في 27 نوفمبر 2026. لم تُنشر الساعات في الخبر."
+  },
+  {
+   "id": "teleferic",
+   "name": "تلفريك الهدا",
+   "area": "قمة الهدا إلى قرية الكر",
+   "about": "17 دقيقة من البرد إلى تهامة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AA%D9%84%D9%81%D8%B1%D9%8A%D9%83%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/hada-cable-car.html",
+   "note": "شغال بحسب خبرين في يوليو وأغسطس 2026. دليل سفر في أبريل 2026 يكتب 9 صباحًا إلى 6 مساءً، و150 ريالًا اتجاه واحد و300 ذهابًا وعودة. ليست من موقع التلفريك نفسه."
+  },
+  {
+   "id": "jammala",
+   "name": "درب الجمالة من جهة الهدا",
+   "area": "جبل كرا، حافة الهدا",
+   "about": "دربان: واحد للجمال وواحد للناس",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D8%B1%D8%A8%20%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D9%84%D8%A9%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/hada-road.html"
+  },
+  {
+   "id": "wadi-muhrim",
+   "name": "وادي محرم",
+   "area": "بين الطائف والهدا",
+   "about": "ميقات على تلة ومزارع ورد تحته",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%8A%D9%82%D8%A7%D8%AA%20%D9%88%D8%A7%D8%AF%D9%8A%20%D9%85%D8%AD%D8%B1%D9%85%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7",
+   "page": "https://taif.naifalduraywish.com/miqat.html"
+  },
+  {
+   "id": "daka",
+   "name": "جبل دكا",
+   "area": "الشفا، 25 كم جنوب غرب الطائف",
+   "about": "من هنا تنشاف تهامة والبحر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D8%AF%D9%83%D8%A7%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/al-shafa.html"
+  },
+  {
+   "id": "dhi-ghazal",
+   "name": "وادي ذي غزال ووادي خماس",
+   "area": "الشفا، قبل المركز بنحو 5 كم",
+   "about": "عنب وتين ورمان بين صخور السيل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%A7%D8%AF%D9%8A%20%D8%B0%D9%8A%20%D8%BA%D8%B2%D8%A7%D9%84%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/al-shafa.html"
+  },
+  {
+   "id": "samallaqi",
+   "name": "سد السملقي",
+   "area": "وادي ثمالة، نحو 30 كم جنوب الطائف",
+   "about": "جدار حجر أطول من ملعبين",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D8%AF%20%D8%A7%D9%84%D8%B3%D9%85%D9%84%D9%82%D9%8A%20%D9%88%D8%A7%D8%AF%D9%8A%20%D8%AB%D9%85%D8%A7%D9%84%D8%A9",
+   "page": "https://taif.naifalduraywish.com/ancient-dams.html"
+  },
+  {
+   "id": "saysad-dam",
+   "name": "سد سيسد ونقشه",
+   "area": "وادي سيسد، نحو 12 كم شرق الطائف",
+   "about": "سنته مكتوبة على صخرة جنبه، والحروف منقوطة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D8%AF%20%D8%B3%D9%8A%D8%B3%D8%AF%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/ancient-dams.html"
+  },
+  {
+   "id": "saysad-park",
+   "name": "متنزه سيسد الوطني",
+   "area": "شرق الطائف، حول السد",
+   "about": "رجعت له الغزلان في نوفمبر 2025",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AA%D9%86%D8%B2%D9%87%20%D8%B3%D9%8A%D8%B3%D8%AF%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/parks.html",
+   "note": "المرحلة الأولى مفتوحة من نوفمبر 2025، وبقية المراحل تحت العمل."
+  },
+  {
+   "id": "okaz",
+   "name": "سوق عكاظ",
+   "area": "شمال شرق الطائف، جهة الحوية",
+   "about": "موسم من 20 يومًا على طريق الحج",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%B9%D9%83%D8%A7%D8%B8%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/souq-okaz.html",
+   "note": "آخر دورة وجدنا أخبارها هي الـ13 في أغسطس 2019. ذُكر ضمن وجهات صيف 2026 من غير برنامج معلن. تأكد قبل المشوار."
+  },
+  {
+   "id": "arfa",
+   "name": "جبال العرفاء وقصر مشرفة",
+   "area": "جنب سوق عكاظ شرقًا وشمالًا",
+   "about": "رسوم أقدم من السوق بأكثر من 2,500 سنة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D9%85%D8%B4%D8%B1%D9%81%D8%A9%20%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/souq-okaz.html"
+  },
+  {
+   "id": "sail",
+   "name": "السيل الكبير، قرن المنازل",
+   "area": "طريق السيل، 35 كم شمال الطائف",
+   "about": "ميقات أهل نجد من أيام النبي ﷺ",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D9%85%D9%8A%D9%82%D8%A7%D8%AA%20%D9%82%D8%B1%D9%86%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%B2%D9%84%20%D8%A7%D9%84%D8%B3%D9%8A%D9%84%20%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1",
+   "page": "https://taif.naifalduraywish.com/miqat.html",
+   "note": "مسجد مخدوم بمواقف حافلات ومرافق وضوء، بحسب تقرير في مايو 2026."
+  },
+  {
+   "id": "kalada",
+   "name": "قرية الكلادا",
+   "area": "بني سعد، وادي السيايل",
+   "about": "قرية مقفولة على نفسها فوق جبل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%AF%D8%A7%20%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AB%D9%8A%D8%A9%20%D8%A8%D9%86%D9%8A%20%D8%B3%D8%B9%D8%AF",
+   "page": "https://taif.naifalduraywish.com/south-villages.html"
+  },
+  {
+   "id": "thaqif",
+   "name": "بيوت ثقيف وحصونها",
+   "area": "قرى ثقيف، محافظة ميسان",
+   "about": "المواشي في السِّفل والعائلة فوقها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%89%20%D8%AB%D9%82%D9%8A%D9%81%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D9%85%D9%8A%D8%B3%D8%A7%D9%86",
+   "page": "https://taif.naifalduraywish.com/south-villages.html"
+  },
+  {
+   "id": "bani-malik",
+   "name": "بني مالك، أسواق ولوز وجبل أبيض",
+   "area": "جنوب ميسان، على الطريق السياحي",
+   "about": "لكل يوم سوق في قرية",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%B9%20%D8%A8%D9%86%D9%8A%20%D9%85%D8%A7%D9%84%D9%83%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9%20%D9%85%D9%8A%D8%B3%D8%A7%D9%86",
+   "page": "https://taif.naifalduraywish.com/south-villages.html"
+  },
+  {
+   "id": "waba",
+   "name": "فوهة الوعبة",
+   "area": "حرة كشب، نحو 250 كم شمال شرق الطائف",
+   "about": "حفرة صنعها بخار، مو نيزك",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%88%D9%87%D8%A9%20%D8%A7%D9%84%D9%88%D8%B9%D8%A8%D8%A9",
+   "page": "https://taif.naifalduraywish.com/wahba-crater.html",
+   "note": "عرب نيوز كتبت في يوليو 2026 عن زوار ينزلون إلى قاعها وعن تحسين خدمات الزوار.",
+   "geo": [
+    22.9006,
+    41.1394
+   ]
+  },
+  {
+   "id": "khuraba",
+   "name": "بركة الخرابة",
+   "area": "وادي العقيق، 50 كم شمال عشيرة",
+   "about": "محطة ماء للحجاج عمرها نحو 12 قرنًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%AE%D8%B1%D8%A7%D8%A8%D8%A9%20%D8%AF%D8%B1%D8%A8%20%D8%B2%D8%A8%D9%8A%D8%AF%D8%A9",
+   "page": "https://taif.naifalduraywish.com/landmarks.html"
+  },
+  {
+   "id": "shanqal",
+   "name": "قلعة شنقل",
+   "area": "شرق وادي تربة",
+   "about": "كان بابها مفتوحًا النهار كله",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%B4%D9%86%D9%82%D9%84%20%D8%AA%D8%B1%D8%A8%D8%A9",
+   "page": "https://taif.naifalduraywish.com/landmarks.html"
+  },
+  {
+   "id": "m-qurashi-roses",
+   "name": "مصنع ومنتجع راشد القرشي للورد",
+   "area": "مركز الهدا",
+   "about": "مزرعة ومعمل ومنتجع في مكان واحد، وتشرح لك الجولة كيف تصير الوردة دهنًا وماء ورد. بعدها تجلس على مشروب بين الشجيرات والنوافير، وجنب المعمل مطعم ومتجر للصابون والدهن.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B5%D9%86%D8%B9%20%D8%B1%D8%A7%D8%B4%D8%AF%20%D8%A7%D9%84%D9%82%D8%B1%D8%B4%D9%8A%20%D9%84%D9%84%D9%88%D8%B1%D8%AF%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-shuyoukh-roses",
+   "name": "مصنع الشيوخ للورد",
+   "area": "طريق الكر، الهدا",
+   "about": "يوريك خطوات الدهن وحدة وحدة: القطف ثم الوزن ثم القدر على نار عالية. ومقهاه يطل على الحديقة نفسها، فتشرب قهوتك وأنت بين الورد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B5%D9%86%D8%B9%20%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE%20%D9%84%D9%84%D9%88%D8%B1%D8%AF%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%D9%8A%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-kamal-roses",
+   "name": "مصنع ومزرعة الكمال",
+   "area": "الهدا",
+   "about": "معمل ورد ومزرعة يستقبلان الزوار، وتجمع الزيارة بين الزرع والمنتجات المحلية. زارها محافظ الطائف في أغسطس 2026 ضمن جولته على مواقع السياحة الزراعية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B5%D9%86%D8%B9%20%D8%A7%D9%84%D9%83%D9%85%D8%A7%D9%84%20%D9%84%D9%84%D9%88%D8%B1%D8%AF%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%D9%8A%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-strawberry-hada",
+   "name": "مزرعة الفراولة",
+   "area": "الهدا، قرب فندق الميريديان",
+   "about": "تقطف الفراولة بيدك من أحواض معلقة، وموسم القطف بين أبريل ويونيو تقريبًا. وباقي السنة فيها طيور وأسماك وبيت مقلوب، وأكشاك تبيع عصير الفراولة والآيسكريم والمربى.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D9%88%D9%84%D8%A9%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html",
+   "note": "الدخول نحو 35 ريالًا حسب صفحة محدّثة في مارس 2026، والقطف بسعر منفصل"
+  },
+  {
+   "id": "m-nakheel-hada",
+   "name": "مطعم النخيل",
+   "area": "غيوم الهدا",
+   "about": "أكل سعودي وعربي على طاولات تطل على الجبال. وإذا نزل الضباب دخل عليك المشهد من غير موعد، والمكان يتسع للعوائل والمجموعات.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D9%86%D8%AE%D9%8A%D9%84%20%D8%BA%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-binsalman-roses",
+   "name": "مزرعة بن سلمان للورد",
+   "area": "الهدا، على طريق الهدا",
+   "about": "مزرعة عائلة تدخلها مجانًا وتشوف القطف الصباحي وقت الموسم. فيها معمل ومتجر ومقهى ونحو 30 جلسة بين الأحواض، وتذوق من منتجات المزارعين.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D9%88%D9%85%D8%B5%D9%86%D8%B9%20%D8%A8%D9%86%20%D8%B3%D9%84%D9%85%D8%A7%D9%86%20%D9%84%D9%84%D9%88%D8%B1%D8%AF%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%D9%8A",
+   "page": "https://taif.naifalduraywish.com/eat.html",
+   "note": "من 7 صباحًا إلى 9:30 مساءً حسب حسابهم"
+  },
+  {
+   "id": "m-tut-village",
+   "name": "قرية التوت",
+   "area": "الهدا، قريب من مزرعة الفراولة",
+   "about": "قرية صغيرة ملونة يقطف فيها العيال التوت في موسمه ويطعمون الحيوانات، وفيها أكشاك آيسكريم. الزوار يرون التذكرة غالية على مساحة المكان والجلسات قليلة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AA%D9%88%D8%AA%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-opal-lounge",
+   "name": "أوبال لاونج",
+   "area": "طريق الهدا الدائري",
+   "about": "مطعم ومقهى جلساته على شكل أكواخ، تدفع رسم دخول بسيطًا وتطلب من الداخل. هادئ ومناسب للعوائل حسب من كتب عنه.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A3%D9%88%D8%A8%D8%A7%D9%84%20%D9%84%D8%A7%D9%88%D9%86%D8%AC%20%D8%A7%D9%84%D9%87%D8%AF%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-ghosn-shafa",
+   "name": "غصن، فرع الشفا",
+   "area": "أعالي الشفا",
+   "about": "من هنا بدأ الاسم قبل أن يكبر ويفتح في الطائف. مبنى حجري يقدم السليق والجريش والمقلوبة مع القهوة المختصة، وعنده لاتيه بالورد. ينزحم وقت الذروة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D9%81%D9%8A%20%D8%BA%D8%B5%D9%86%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html",
+   "note": "يوميًا من 6 صباحًا إلى 1 بعد منتصف الليل حسب موقعه"
+  },
+  {
+   "id": "m-seven-huts",
+   "name": "الأكواخ السبعة",
+   "area": "الشفا",
+   "about": "أكواخ خشبية للعوائل وجلسات مكشوفة حول نافورة، ونسمة الجبل باردة. الزوار يذكرون القهوة السعودية والكوكيز الساخن في المقلاة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%A3%D9%83%D9%88%D8%A7%D8%AE%20%D8%A7%D9%84%D8%B3%D8%A8%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-breezes",
+   "name": "بريزس كافيه",
+   "area": "طريق الشفا الدائري",
+   "about": "مراجيح مزينة بالورد وجسر زجاجي معلق، وقهوة مقطرة بحبوب إثيوبية وكولومبية. الأحلى أن تصل بعد العصر وتنتظر الغروب، ومعك جاكيت خفيف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%B1%D9%8A%D8%B2%D8%B3%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-baz",
+   "name": "باز كافيه",
+   "area": "مرتفعات الشفا",
+   "about": "قهوة مختصة وحلا بإطلالة على الجبال، بجلسات داخلية وخارجية. اللي معه عيال يلقى منطقة لعب وانزلاقًا على الحبل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%A7%D8%B2%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-shar",
+   "name": "شار الشفا",
+   "area": "الشفا",
+   "about": "مقهى مكشوف على الجبال، وفي بعض الأيام يصير الغيم تحت مستوى نظرك. أهدأ أوقاته الصباح الباكر، وأجملها قبل المغرب.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-daira",
+   "name": "الدائرة كوفي",
+   "area": "طريق وادي ذي غزال، الشفا",
+   "about": "جلسات وسط الخضرة، يمر فيها مجرى ماء وشلالات صغيرة. القهوة والتشيز كيك هما الطلب المعروف، والزوار ينبهون إلى بطء الطلبات ورسوم الجلسات الخاصة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9%20%D9%83%D9%88%D9%81%D9%8A%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-dakkat-ghazal",
+   "name": "دكة غزال",
+   "area": "منتجع غزال، طريق الأمير نايف، الشفا",
+   "about": "توصلك عربة قولف مجانًا إلى الجلسات العليا، والمكان معمول للغروب. بعض المقاعد لها رسم على الشخص، فاسأل قبل ما تجلس.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D9%83%D8%A9%20%D8%BA%D8%B2%D8%A7%D9%84%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html",
+   "note": "من 3 عصرًا إلى 1 بعد منتصف الليل حسب دليل المسافرون، والزوار يقولون إن أوقات الخرائط غير دقيقة"
+  },
+  {
+   "id": "m-ghazal-cafe",
+   "name": "غزال كافيه",
+   "area": "منتجع غزال، طريق الأمير نايف، الشفا",
+   "about": "يطل على وادي غزال ويفتح من بدري، فيصلح لقهوة الصباح قبل الزحمة. الجلسات العليا برسم إضافي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%BA%D8%B2%D8%A7%D9%84%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html",
+   "note": "من 8 صباحًا إلى 2 بعد منتصف الليل حسب دليل المسافرون"
+  },
+  {
+   "id": "m-dam-ghazal",
+   "name": "شاهي دم غزال",
+   "area": "الشفا",
+   "about": "كشك صغير مفتوح ليل ونهار، والطلب شاهي منعنع مع ذرة مشوية أو أناناس. وقفة قصيرة وأنت تلف الشفا، وأسعاره أعلى قليلًا من المعتاد حسب الزوار.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D9%87%D9%8A%20%D8%AF%D9%85%20%D8%BA%D8%B2%D8%A7%D9%84%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-bin-fadel",
+   "name": "بن فاضل فيو",
+   "area": "داخل منتجع بن فاضل، الشفا",
+   "about": "مقهى المنتجع يطل على مرتفعات الشفا وعنده مسطح ماء. ديكوره حديث وتشكيلة الحلا فيه متنوعة، ويناسب جلسة العائلة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%86%20%D9%81%D8%A7%D8%B6%D9%84%20%D9%81%D9%8A%D9%88%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-dhi-cafe",
+   "name": "ضي كافيه",
+   "area": "الشفا",
+   "about": "مقهى حديث في الشفا يعرفه الناس بالكركديه وأصابع الوافل قبل القهوة. محطة خفيفة إذا امتلأت المقاهي المطلة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B6%D9%8A%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-jeez-farm",
+   "name": "مزرعة ومقهى الجيز",
+   "area": "طريق الشفا الدائري",
+   "about": "جلساته داخل المزارع نفسها، وتذكره الأدلة ضمن أماكن الفطور في الطائف. اتصل قبل ما تطلع لأن أوقاته غير منشورة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D9%88%D9%85%D9%82%D9%87%D9%89%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-bayt-alward",
+   "name": "بيت الورد الطائفي",
+   "area": "قرية الغريف، أعالي الشفا",
+   "about": "أربعة أشياء في مكان واحد: مزرعة ورد، ومعمل تقطير، ومعرض عطور، ومقهى يطل على طبيعة الشفا. ولهم فرع بيع صغير في الهدا لمن لا يطلع الشفا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D9%88%D8%B1%D8%AF%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%D9%8A%20%D9%85%D8%B5%D9%86%D8%B9%20%D9%88%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-afiya-farm",
+   "name": "مزرعة السفياني للورد (منتجع العافية)",
+   "area": "الشفا، على طريق بني عمر السياحي",
+   "about": "هنا تتذوق السليق الطائفي بلحم من المنطقة، وتشوف تقطير ماء الورد بالطريقة القديمة. وفيها مقهى بين الشجر، وركن عسل محلي، وخيل ومراجيح للعيال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D9%85%D8%B4%D8%B9%D9%84%20%D8%A7%D9%84%D8%B3%D9%81%D9%8A%D8%A7%D9%86%D9%8A%20%D9%84%D9%84%D9%88%D8%B1%D8%AF%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-mutill-saif",
+   "name": "مطل السيف",
+   "area": "الشفا، خلف منتزه الهدبان",
+   "about": "مطعم ومقهى ومزرعة في مكان واحد، وأكله شعبي سعودي. فيه جلسات مغلقة ومفتوحة، ويطبخون الذبائح للمناسبات، فيصلح للجمعة الكبيرة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%B3%D9%8A%D9%81%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-reef-farm",
+   "name": "مزرعة الريف",
+   "area": "الشفا",
+   "about": "مقهى مرتفع بجلسات داخلية وخارجية، وحوله بحيرة صغيرة وشلال وجسر معلق. وفيها حديقة طيور وفراشات وكشك آيسكريم، فالعيال هم أصحاب القرار هنا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B2%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B1%D9%8A%D9%81%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "m-rose-terraces",
+   "name": "مدرجات الورد",
+   "area": "جبل دكا، الشفا",
+   "about": "اللقاء عند مدرجات الورد في جبل دكا، ومنها جولة من العصر إلى الليل في مزرعة محلية مع مرشد يتكلم العربية والإنجليزية وغداء وضيافة. الحجز مسبق، والعمر من 7 سنوات.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA%20%D8%A7%D9%84%D9%88%D8%B1%D8%AF%20%D8%AC%D8%A8%D9%84%20%D8%AF%D9%83%D8%A7%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7",
+   "page": "https://taif.naifalduraywish.com/eat.html",
+   "note": "من 3 عصرًا إلى 9 مساءً بحجز مسبق"
+  },
+  {
+   "id": "m-thursday-market",
+   "name": "سوق الخميس",
+   "area": "صيادة بني مالك، محافظة ميسان، قريب من طريق الطائف الباحة السياحي",
+   "about": "البسطات تنصب قبل الفجر، وعمر السوق أكثر من 70 سنة. يطلع له أهل تهامة وينزل له أهل السراة، ويرجعون بلوز بجلي وسمن وعسل سدر وسمر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3%20%D8%B5%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A8%D9%86%D9%8A%20%D9%85%D8%A7%D9%84%D9%83%20%D9%85%D9%8A%D8%B3%D8%A7%D9%86",
+   "page": "https://taif.naifalduraywish.com/eat.html",
+   "note": "كل خميس، والأفضل من بدري"
+  },
+  {
+   "id": "m-fruit-stalls",
+   "name": "مباسط الفواكه على الطريق",
+   "area": "طرق الشفا والهدا وبني سعد وميسان، قريب من طريق الجنوب السياحي",
+   "about": "في الصيف تصطف البسطات على طرق الجبل وتشتري منها ثمر المزارع القريبة مباشرة. فيها المشمش والتوت والبرشومي والحماط والعنب والرمان، كل واحد في وقته.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%88%D8%A7%D9%83%D9%87%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%20%D8%B7%D8%B1%D9%8A%D9%82%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7",
+   "page": "https://taif.naifalduraywish.com/eat.html",
+   "note": "موسمية في الصيف وبداية الخريف"
+  },
+  {
+   "id": "m-vira",
+   "name": "مطعم ومقهى منتجع فيرا",
+   "area": "السيل الصغير",
+   "about": "محطة للعوائل على جهة السيل: مشاوٍ وبحريات وبيتزا في مطعم واحد، ومقهى مستقل. وعنده حديقة طيور ومنطقة ألعاب كبيرة تشغل العيال وأنت تتغدى.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%86%D8%AA%D8%AC%D8%B9%20%D9%81%D9%8A%D8%B1%D8%A7%20%D8%A7%D9%84%D8%B3%D9%8A%D9%84%20%D8%A7%D9%84%D8%B5%D8%BA%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-baitna",
+   "name": "بيتنا القديم",
+   "area": "شارع أسامة بن زيد، قروى، قريب من بيت الكاتب التاريخي",
+   "about": "بيت من ثلاثة أدوار، كل ركن فيه أثاث قديم وتلفزيونات أول وأدوات ما عاد تشوفها في البيوت. الأكل سعودي شعبي، ويفتح من العصر إلى قريب الفجر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%D9%86%D8%A7%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-mallah",
+   "name": "مّله",
+   "area": "طريق الملك خالد، السرور، قريب من حديقة الملك عبدالله",
+   "about": "يستقبلك بخبز بالجبن والتمر قبل ما تطلب، وفيه من الشراب ماء الورد الطائفي. السليق والمبشور هما اللي يرجع الناس لهما، والجلسات بين صالات وحوش وغرف عوائل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D9%84%D9%87%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-mabshur",
+   "name": "محفور السعودي (مبشور الطائف)",
+   "area": "طريق المطار، الريان، قريب من قصر شبرا التاريخي",
+   "about": "المبشور لحم أو دجاج مفتّت مع مقبلاته، وقائمة المطعم قصيرة تدور حوله. يفتح من الفجر، وقصر شبرا على نحو 500 متر، فاجمعهما في مشوار واحد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D9%81%D9%88%D8%B1%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%20%D9%85%D8%A8%D8%B4%D9%88%D8%B1%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-saleeg-old",
+   "name": "سليق ومضغوط الطائف القديم",
+   "area": "حي السلامة، قريب من سوق البلد",
+   "about": "السليق بالدجاج أو اللحم هو اسم المحل وسبب زحمته، ويجي معه مرق. إذا ودك بلحم الفرن فالانتظار أطول من السليق العادي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%84%D9%8A%D9%82%20%D9%88%D9%85%D8%B6%D8%BA%D9%88%D8%B7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-bait-saleeq",
+   "name": "بيت السليق الطائفي",
+   "area": "مسرة",
+   "about": "عنده السليق على أكثر من وجه: عربي وطائفي وملكي بالقشطة والسمن. ومعه عصيدة بالمرق أو بالسمن لمن وده بشي أقدم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D9%8A%D8%AA%20%D8%A7%D9%84%D8%B3%D9%84%D9%8A%D9%82%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%D9%8A%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-qursan-samn",
+   "name": "قرصان وسمن",
+   "area": "مسرة",
+   "about": "قائمته كلها حب وسمن: مصابيب بر ودخن، وقرص، وفتة، وعريكة، وجريش. اطلب صندوق الخمس حبات إذا ودك تذوق أكثر من صنف.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D8%B5%D8%A7%D9%86%20%D9%88%D8%B3%D9%85%D9%86%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-hawaya",
+   "name": "حوايا للمأكولات الجاوية",
+   "area": "قروى",
+   "about": "رز جاوي بصحن مشكّل: لحم مفروم ودجاج وفاصوليا وبطاطس وباذنجان، ومعه شوربة وسمبل. وفيه ساتي لحم ودجاج، وسلطة بصلصة الفول السوداني.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AD%D9%88%D8%A7%D9%8A%D8%A7%20%D9%84%D9%84%D9%85%D8%A3%D9%83%D9%88%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D8%A7%D9%88%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-souq-balad",
+   "name": "سوق البلد",
+   "area": "وسط الطائف، بين باب الريع وباب الحزم وباب العباس",
+   "about": "تشتري منه سمن بري وعسل وأقط وجبن وحبوب ودهن ورد من محلات متجاورة. وللجوع اللحظي: كبدة وبليلة وهريسة ومطبق، ومخابز تبيع خبز الشعير والدخن.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-fruit-market",
+   "name": "سوق الخضار المركزي",
+   "area": "سوق الخضار والفواكه، الطائف",
+   "about": "هنا يوصل عنب الطائف ورمانه وينباع بالحراج. في مهرجان أكتوبر 2025 تراوحت كراتين الحراج بين 20 و300 ريال، ووصل صنف رمان فاخر إلى 2300 ريال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D8%AE%D8%B6%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-shahi-hakim",
+   "name": "شاهي حكيم",
+   "area": "الشهداء الجنوبية، قريب من سوق البلد",
+   "about": "محل صغير داخل الحي، طاولاته لشخصين، ومتخصص في الشاي بأنواعه ومنه الكركديه. مع الشاي معجنات بالجوز، وسوق البلد على نحو كيلومتر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D9%87%D9%8A%20%D8%AD%D9%83%D9%8A%D9%85%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-zaman",
+   "name": "مطعم وديوانية زمان",
+   "area": "شارع ابن خلدون",
+   "about": "ديوانية تفتح 5 الفجر، وفطورها لبنة ومربى وفول وكبدة ومقلقل. وعندهم عصيدة ومرق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%88%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D9%8A%D8%A9%20%D8%B2%D9%85%D8%A7%D9%86%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-khaled-mandi",
+   "name": "مطعم خالد للمندي والحنيذ",
+   "area": "شارع حسان بن ثابت، طريق الجنوب",
+   "about": "على الطريق النازل إلى الباحة، ويشتغل من 4:30 الفجر، فيخدم المسافر بدري. المندي أكثر ما يُطلب، وبعض الزوار يشوف لحم الضأن غالي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%AE%D8%A7%D9%84%D8%AF%20%D9%84%D9%84%D9%85%D9%86%D8%AF%D9%8A%20%D9%88%D8%A7%D9%84%D8%AD%D9%86%D9%8A%D8%B0%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-sharq-sweets",
+   "name": "حلويات الشرق",
+   "area": "شارع الفرزدق، قروى",
+   "about": "البقلاوة هي اللي يوصون بها زواره، ويبيع معها جبن أبيض ومعجنات. سعره معقول على جودته.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%B1%D9%82%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%20%D9%82%D8%B1%D9%88%D9%89",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-queen-taste",
+   "name": "مذاق الملكة",
+   "area": "شهار",
+   "about": "محل حلويات كبير يعرفه أهل المدينة، عليه أكثر من 22 ألف تقييم في قوقل. تاخذ منه كيك ومعجنات حلوة ومالحة وعصير طازج.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B0%D8%A7%D9%82%20%D8%A7%D9%84%D9%85%D9%84%D9%83%D8%A9%20%D9%84%D9%84%D8%AD%D9%84%D9%88%D9%8A%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%20%D8%B4%D9%87%D8%A7%D8%B1",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-ammari-hawiya",
+   "name": "مطاعم ومطابخ العماري",
+   "area": "الحوية، شارع السلطانة",
+   "about": "مطبخ من مطابخ الحوية يشتغل من 11 الصبح إلى 1 الليل، داخل المحل أو سفري. خيار غداء لمن طالع إلى المطار أو عكاظ.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D9%88%D9%85%D8%B7%D8%A7%D8%A8%D8%AE%20%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D8%B1%D9%8A%20%D8%A7%D9%84%D8%AD%D9%88%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-badia",
+   "name": "البادية",
+   "area": "مدينة الطائف",
+   "about": "السليق هنا ثقيل على أصوله: سمن وقشطة ودجاج فوق الرز. وختامه كنافة بالقشطة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D9%84%D9%8A%D9%82%20%D8%A7%D9%84%D8%A8%D8%A7%D8%AF%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-sharqiya",
+   "name": "آيسكريم الشرقية",
+   "area": "شارع عكاظ",
+   "about": "يُذكر أنه أقدم محل آيسكريم محلي في الطائف. مرّ عليه بعد جولة السوق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A2%D9%8A%D8%B3%D9%83%D8%B1%D9%8A%D9%85%20%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D9%83%D8%A7%D8%B8",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-alam-akhdar",
+   "name": "العلم الأخضر",
+   "area": "شارع حسان بن ثابت",
+   "about": "مقلقل وكبدة على الصاج، وعائلة واحدة تطبخها جيلًا بعد جيل. ما تلقى فيه قائمة طويلة، روح له لهالصنفين.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%20%D8%A7%D9%84%D8%A3%D8%AE%D8%B6%D8%B1%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-sayrafi",
+   "name": "فرن الصيرفي",
+   "area": "حارة السلامة، قريب من مسجد عبدالله بن عباس",
+   "about": "من أفران الطائف القديمة، بدأ في حارة فوق ثم انتقل إلى حارة السلامة وما زال يخبز. اطلب عيش الحب بحجمه الكبير والشابورة، وله منفذ بيع في برحة العباس.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D8%B1%D9%86%20%D8%A7%D9%84%D8%B5%D9%8A%D8%B1%D9%81%D9%8A%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-difa",
+   "name": "فرن الدفاع",
+   "area": "شارع أبو العتاهية، حارة البخارية",
+   "about": "يسمونه أهل الطائف فرن الجيش، لأن خبزه كان يروح لوزارة الدفاع ومستشفيات المدينة. يُقال إنه تأسس عام 1361هـ في حارة الشرقية، وهو اليوم في حارة البخارية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D8%B1%D9%86%20%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9%20%D8%AD%D8%A7%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A8%D8%AE%D8%A7%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-shawly",
+   "name": "فول الشاولي",
+   "area": "قروى",
+   "about": "بين أصناف المطبق عنده واحد حلو محشي بجبن بلدي من الطائف، ومعه هريسة حجازية تنباع بالنفر أو نصف كيلو. الباقي فطور حجازي كامل: فول وعدس مبخّر، ومعصوب، وتميس بالسمن أو الكراث.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%88%D9%84%20%D8%A7%D9%84%D8%B4%D8%A7%D9%88%D9%84%D9%8A%20%D9%82%D8%B1%D9%88%D9%89%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-masoob",
+   "name": "معصوب الطائف",
+   "area": "طريق السيل",
+   "about": "يفتح 4:30 الفجر، يقفل الظهر، ثم يرجع من 7 المساء. المعصوب عنده من السادة إلى الملكي والتمر بالقشطة، ومعه عريكة وفتة تمر وشكشوكة عدنية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B9%D8%B5%D9%88%D8%A8%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%20%D8%B7%D8%B1%D9%8A%D9%82%20%D8%A7%D9%84%D8%B3%D9%8A%D9%84",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-masoob-2",
+   "name": "معصوب الطائف 2",
+   "area": "السلطانة، الحوية",
+   "about": "محل فطور في شمال المدينة، أكثر من ألف شخص قيّموه في قوقل بمتوسط 4.5. يشتغل من 5 إلى 11 الصبح ثم من 6 المساء، والموقف قدامه يضيق أحيانًا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B9%D8%B5%D9%88%D8%A8%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81%20%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86%D8%A9%20%D8%A7%D9%84%D8%AD%D9%88%D9%8A%D8%A9",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-kabaru",
+   "name": "كابارو",
+   "area": "شارع الستين، جنب ملعب الملك فهد، الحوية",
+   "about": "محمصة ومقهى ومطعم في مكان واحد، فتلقى الكولد برو ومعه فطور. الفرنش توست أشهر طلباته، ويوم الجمعة ما يفتح إلا العصر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%88%D9%85%D9%82%D9%87%D9%89%20%D9%88%D9%85%D8%AD%D9%85%D8%B5%D8%A9%20%D9%83%D8%A7%D8%A8%D8%A7%D8%B1%D9%88%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-fanaa-ward",
+   "name": "فناء ورد",
+   "area": "شارع شبرا، العقيق، قريب من قصر شبرا التاريخي",
+   "about": "على نفس الشارع اللي فيه قصر شبرا، بجلسات خارجية ويشتغل 24 ساعة. زواره يذكرون المسخن والمحمرة والكرواسون مع القهوة، وفيه شيشة فاحسب حسابها إذا معك صغار.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D9%86%D8%A7%D8%A1%20%D9%88%D8%B1%D8%AF%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-taraf",
+   "name": "ترف شوكلت كافيه",
+   "area": "داخل متنزه الردف",
+   "about": "مقهى شوكولاتة وقهوة داخل المتنزه نفسه، بجلسات داخلية وخارجية. يفتح من 4 العصر إلى قريب 2 الليل، وقائمته قصيرة والحلا أحسن ما فيها.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AA%D8%B1%D9%81%20%D8%B4%D9%88%D9%83%D9%84%D8%AA%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D8%B1%D8%AF%D9%81%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-aston",
+   "name": "استون كوفي",
+   "area": "جنوب المدينة، جهة الشفا",
+   "about": "المقهى وسط حديقة تراثية فيها مبانٍ حجرية قديمة، وعندهم إسطبل خيل وألعاب للصغار. يفتح من 4 العصر تقريبًا، ويناسب وقفة على طريق الشفا.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D8%B3%D8%AA%D9%88%D9%86%20%D9%83%D9%88%D9%81%D9%8A%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-habra",
+   "name": "مطاعم هبرة لحم",
+   "area": "طريق الملك عبدالله",
+   "about": "الرز باللحم الضأن هو اللي يمدحه الزوار هنا، ومعه برياني وسمبوسة جبن للصغار. من 12 الظهر إلى 1 الليل، والجمعة من 1 الظهر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D9%87%D8%A8%D8%B1%D8%A9%20%D9%84%D8%AD%D9%85%20%D8%B7%D8%B1%D9%8A%D9%82%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-hadrami",
+   "name": "مطبخ ومندي الحضرمي",
+   "area": "شارع الأربعين، الحلقة الشرقية",
+   "about": "مندي دجاج ولحم مقابل نادي عكاظ، من 11 الصبح إلى نصف الليل. زواره يمدحون الطعم، وواحد منهم شاف الكمية أقل من المتوقع.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%A8%D8%AE%20%D9%88%D9%85%D9%86%D8%AF%D9%8A%20%D8%A7%D9%84%D8%AD%D8%B6%D8%B1%D9%85%D9%8A%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D9%8A%D9%86%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "c-fatira-jamr",
+   "name": "فطيرة وشاهي جمر",
+   "area": "قروى",
+   "about": "فطيرة بالعسل أو الجبن أو اللبنة بالحبة السوداء، وبجنبها شاي أو كرك أو حليب عدني. أغلب الفطائر بين 4 و9 ريال في قائمة التوصيل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%81%D8%B7%D9%8A%D8%B1%D8%A9%20%D9%88%D8%B4%D8%A7%D9%87%D9%8A%20%D8%AC%D9%85%D8%B1%20%D9%82%D8%B1%D9%88%D9%89%20%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D9%81",
+   "page": "https://taif.naifalduraywish.com/eat.html"
+  }
+ ]
+}

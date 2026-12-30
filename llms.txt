@@ -1,0 +1,61 @@
+# أشياء لا تعرفها عن الطائف
+
+> دليل مستقل عن الطائف في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-30
+- بيانات الأماكن بصيغة JSON: https://taif.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [الطائف ليوم وليومين](https://taif.naifalduraywish.com/one-day.html): المدينة في يوم، والجبل في يوم. لا تخلطهم إلا لو وقتك ضيق.
+- [أوقات الطائف وأسعارها والمجاني](https://taif.naifalduraywish.com/hours-prices.html): أكثر الطائف بلا بوابة، والقليل اللي له بوابة ما ينشر دوامه.
+- [الطائف مع العيال](https://taif.naifalduraywish.com/kids.html): محطات قصيرة، وبينها أكل ولعب.
+- [موسم الورد الطائفي 2027](https://taif.naifalduraywish.com/rose-season.html): وردة تنقطف من الفجر إلى السابعة.
+- [أفضل وقت لزيارة الطائف](https://taif.naifalduraywish.com/best-time.html): ليل أغسطس هنا مثل نهار يناير، تقريبًا.
+- [فعاليات الطائف 2027](https://taif.naifalduraywish.com/events.html): نكتب المعلن، ونقول لك وش ما أُعلن.
+- [كم تبعد الطائف عن مكة وجدة؟](https://taif.naifalduraywish.com/getting-there.html): طريقان من مكة: واحد يلف وواحد يمشي سيدة.
+- [أكل الطائف](https://taif.naifalduraywish.com/taif-food.html): الرز هنا يذوب في المرق، والسمن له الكلمة الأخيرة.
+- [فطور الطائف](https://taif.naifalduraywish.com/breakfast.html): المدينة اللي تقطف وردها قبل الشمس، فطورها بدري.
+- [كافيهات الشفا والهدا بإطلالة، ومقاهي مدينة الطائف](https://taif.naifalduraywish.com/cafes.html): بعضها فوق الغيم، وبعضها داخل متنزه، وواحد ما ينام.
+- [فواكه الطائف ومواسمها](https://taif.naifalduraywish.com/fruits.html): جاي عشان فاكهة؟ الشهر أهم من المكان.
+- [ليش سميت الطائف بهذا الاسم؟](https://taif.naifalduraywish.com/why-taif.html): مدينة أخذت اسمها من جدار ما عاد موجود.
+
+## معالم
+- [قصر شبرا في الطائف](https://taif.naifalduraywish.com/shubra-palace.html): قصر أبيض اسمه من القاهرة، ورخامه من إيطاليا، وساكنه حكم منه في الصيف.
+- [سوق البلد في الطائف](https://taif.naifalduraywish.com/souq-al-balad.html): السور راح، والناس ما زالت توصف المكان بأبوابه.
+- [مساجد الطائف القديمة](https://taif.naifalduraywish.com/old-mosques.html): واحد على 15 ألف متر، وواحد 8 أمتار في 7.
+- [تلفريك الهدا](https://taif.naifalduraywish.com/hada-cable-car.html): تطلع ومعك جاكيت، وتوصل تحت تدوّر ظل.
+- [طريق الهدا (الكر)](https://taif.naifalduraywish.com/hada-road.html): جبل واحد نزلوه بالجمال، ثم بالسيارة، ثم بالتلفريك.
+- [الشفا في الطائف](https://taif.naifalduraywish.com/al-shafa.html): جاكيت حتى في أغسطس، وبحر ينشاف لو رضي الغبار.
+- [مزارع ومصانع الورد في الطائف](https://taif.naifalduraywish.com/rose-farms.html): تشوف القدر، وتشم الفرق، وتشتري وأنت فاهم.
+- [سوق عكاظ في الطائف](https://taif.naifalduraywish.com/souq-okaz.html): موسم من 20 يومًا قبل الحج، ورسوم على الصخر قبله بأكثر من ألفي سنة.
+- [فوهة الوعبة](https://taif.naifalduraywish.com/wahba-crater.html): حفرة صنعها بخار، مو نيزك.
+- [سد سيسد وسد السملقي](https://taif.naifalduraywish.com/ancient-dams.html): واحد عليه توقيع وسنة، وواحد أكبر منه وما اتفقوا على عمره.
+- [متنزه الردف ومتنزه سيسد في الطائف](https://taif.naifalduraywish.com/parks.html): واحد للعصرية والعيال، وواحد لصباح تمشي فيه وما تسمع أحد.
+- [جنوب الطائف](https://taif.naifalduraywish.com/south-villages.html): حجر أبيض على راس كل حصن، ولوز ما يشبه لوز السوبرماركت.
+- [ميقات الطائف](https://taif.naifalduraywish.com/miqat.html): واد واحد أعلاه ورد وأسفله طريق نجد القديم.
+
+## فصول الدليل
+- [الرئيسية](https://taif.naifalduraywish.com/): البداية والخريطة والمواسم
+- [أسئلة عن الطائف](https://taif.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم الطائف](https://taif.naifalduraywish.com/landmarks.html): 28 معلمًا بمواعيدها
+- [قبل ما تجي](https://taif.naifalduraywish.com/before.html): 12 نقطة قبل الزيارة
+- [وين تاكل وتتقهوى](https://taif.naifalduraywish.com/eat.html): 58 مكانًا للأكل والقهوة
+- [السفرة الطائفية](https://taif.naifalduraywish.com/food.html): 18 صنفًا ومتى تؤكل
+- [الأرض والأثر](https://taif.naifalduraywish.com/history.html): السدود والنقوش والحصون
+- [الجبل وأهله](https://taif.naifalduraywish.com/nature.html): الشجر والطير والحيوان
+- [الجديد والفعاليات](https://taif.naifalduraywish.com/new.html): وش شغال ووش متوقف
+- [الطائف بالأرقام](https://taif.naifalduraywish.com/numbers.html): 12 رقمًا بمصادرها
+- [الصنعة والعادات](https://taif.naifalduraywish.com/people.html): المجرور والحرف والكلمات
+- [وش تاخذ معك](https://taif.naifalduraywish.com/products.html): 18 منتجًا ووين تلقاها
+- [الورد](https://taif.naifalduraywish.com/rose.html): من الشجرة إلى القارورة
+- [المسارات](https://taif.naifalduraywish.com/routes.html): خمس جولات جاهزة
+- [أشياء لا تعرفها](https://taif.naifalduraywish.com/secrets.html): 25 معلومة قصيرة
+- [المجتمع](https://taif.naifalduraywish.com/society.html): الأدب والتعليم والغناء
+- [الحكاية](https://taif.naifalduraywish.com/story.html): 25 محطة وصور قديمة
+- [الجولة](https://taif.naifalduraywish.com/tour.html): مجسم الأرض من فوق
+- [رحلتك](https://taif.naifalduraywish.com/trip.html): خطة على مقاسك
+- [عن الدليل](https://taif.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور
